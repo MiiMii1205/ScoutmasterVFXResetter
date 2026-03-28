@@ -8,7 +8,7 @@ repository = "https://thunderstore.io"
 namespace = "OracleTeam"
 name = "ScoutmasterVFXResetter"
 description = "A simple mod that lets you reset the scoutmaster's static VFX by pressing a key (configurable)"
-websiteUrl = "" # TODO: Add a link to your mod repository here (optional)
+websiteUrl = "https://github.com/MiiMii1205/ScoutmasterVFXResetter"
 containsNsfwContent = false
 
 [package.dependencies]
