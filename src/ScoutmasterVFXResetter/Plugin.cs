@@ -24,8 +24,8 @@ public partial class Plugin : BaseUnityPlugin
         Log = Logger;
         
         _configResetKey = this.Config.Bind(
-            section: "Push Settings",
-            key: "SelfPushKey",
+            section: "Refresh Key",
+            key: "RefreshKey",
             defaultValue: KeyCode.F3,
             description: "The keyboard key used to reset the Scoutmaster VFX. Example: F, E, G, etc."
         );
