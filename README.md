@@ -1,4 +1,7 @@
 # Scoutmaster VFX Resetter
+[![Thunderstore Version](https://img.shields.io/thunderstore/v/OracleTeam/ScoutmasterVFXResetter?style=for-the-badge)](https://thunderstore.io/c/peak/p/OracleTeam/ScoutmasterVFXResetter/)
+[![Thunderstore Downloads](https://img.shields.io/thunderstore/dt/OracleTeam/ScoutmasterVFXResetter?style=for-the-badge)](https://thunderstore.io/c/peak/p/OracleTeam/ScoutmasterVFXResetter/)
+[![Thunderstore Likes](https://img.shields.io/thunderstore/likes/OracleTeam/ScoutmasterVFXResetter?style=for-the-badge)](https://thunderstore.io/c/peak/p/OracleTeam/ScoutmasterVFXResetter/)
 
 A simple mod that lets you reset the scoutmaster's static VFX by pressing a key (<kbd>F3</kbd> by default).
 
